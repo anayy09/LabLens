@@ -1,0 +1,7 @@
+marker_id,marker_display,value,units,ref_low,ref_high,collected_date,notes
+total_cholesterol,Total Cholesterol,210,mg/dL,125,200,2025-10-05,Borderline high
+ldl_cholesterol,LDL Cholesterol,128,mg/dL,0,100,2025-10-05,Elevated - lifestyle changes recommended
+hdl_cholesterol,HDL Cholesterol,55,mg/dL,40,999,2025-10-05,Adequate
+triglycerides,Triglycerides,135,mg/dL,0,150,2025-10-05,Normal
+vldl_cholesterol,VLDL Cholesterol,27,mg/dL,5,40,2025-10-05,Normal
+cholesterol_hdl_ratio,Cholesterol/HDL Ratio,3.8,ratio,0,5.0,2025-10-05,Desirable

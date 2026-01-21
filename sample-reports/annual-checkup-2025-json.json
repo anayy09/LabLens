@@ -1,0 +1,145 @@
+{
+  "report_metadata": {
+    "filename": "Annual Physical - December 2025",
+    "collected_date": "2025-12-15",
+    "lab_name": "HealthFirst Diagnostics",
+    "patient_id": "DEMO-001"
+  },
+  "results": [
+    {
+      "marker_id": "total_cholesterol",
+      "marker_display": "Total Cholesterol",
+      "value": 198.0,
+      "units": "mg/dL",
+      "ref_low": 125.0,
+      "ref_high": 200.0,
+      "notes": "Borderline high"
+    },
+    {
+      "marker_id": "ldl_cholesterol",
+      "marker_display": "LDL Cholesterol",
+      "value": 118.0,
+      "units": "mg/dL",
+      "ref_low": 0.0,
+      "ref_high": 100.0,
+      "notes": "Above optimal"
+    },
+    {
+      "marker_id": "hdl_cholesterol",
+      "marker_display": "HDL Cholesterol",
+      "value": 62.0,
+      "units": "mg/dL",
+      "ref_low": 40.0,
+      "ref_high": 999.0,
+      "notes": "Good"
+    },
+    {
+      "marker_id": "triglycerides",
+      "marker_display": "Triglycerides",
+      "value": 88.0,
+      "units": "mg/dL",
+      "ref_low": 0.0,
+      "ref_high": 150.0,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "glucose_fasting",
+      "marker_display": "Fasting Glucose",
+      "value": 96.0,
+      "units": "mg/dL",
+      "ref_low": 70.0,
+      "ref_high": 100.0,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "hba1c",
+      "marker_display": "Hemoglobin A1c",
+      "value": 5.4,
+      "units": "%",
+      "ref_low": 0.0,
+      "ref_high": 5.7,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "tsh",
+      "marker_display": "TSH",
+      "value": 2.1,
+      "units": "mIU/L",
+      "ref_low": 0.4,
+      "ref_high": 4.5,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "vitamin_d",
+      "marker_display": "Vitamin D, 25-OH",
+      "value": 38.0,
+      "units": "ng/mL",
+      "ref_low": 30.0,
+      "ref_high": 100.0,
+      "notes": "Adequate"
+    },
+    {
+      "marker_id": "vitamin_b12",
+      "marker_display": "Vitamin B12",
+      "value": 485.0,
+      "units": "pg/mL",
+      "ref_low": 200.0,
+      "ref_high": 900.0,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "creatinine",
+      "marker_display": "Creatinine",
+      "value": 0.95,
+      "units": "mg/dL",
+      "ref_low": 0.6,
+      "ref_high": 1.2,
+      "notes": "Normal kidney function"
+    },
+    {
+      "marker_id": "alt",
+      "marker_display": "ALT (SGPT)",
+      "value": 28.0,
+      "units": "U/L",
+      "ref_low": 7.0,
+      "ref_high": 56.0,
+      "notes": "Normal liver enzyme"
+    },
+    {
+      "marker_id": "ast",
+      "marker_display": "AST (SGOT)",
+      "value": 24.0,
+      "units": "U/L",
+      "ref_low": 10.0,
+      "ref_high": 40.0,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "hemoglobin",
+      "marker_display": "Hemoglobin",
+      "value": 14.8,
+      "units": "g/dL",
+      "ref_low": 13.5,
+      "ref_high": 17.5,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "wbc",
+      "marker_display": "White Blood Cell Count",
+      "value": 6.8,
+      "units": "K/uL",
+      "ref_low": 4.5,
+      "ref_high": 11.0,
+      "notes": "Normal"
+    },
+    {
+      "marker_id": "platelets",
+      "marker_display": "Platelet Count",
+      "value": 245.0,
+      "units": "K/uL",
+      "ref_low": 150.0,
+      "ref_high": 400.0,
+      "notes": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+marker_id,marker_display,value,units,ref_low,ref_high,collected_date,notes
+glucose_fasting,Fasting Glucose,88,mg/dL,70,100,2025-11-20,Normal
+sodium,Sodium,140,mmol/L,136,145,2025-11-20,Normal
+potassium,Potassium,4.2,mmol/L,3.5,5.0,2025-11-20,Normal
+chloride,Chloride,102,mmol/L,98,107,2025-11-20,Normal
+co2,Carbon Dioxide,26,mmol/L,23,29,2025-11-20,Normal
+bun,Blood Urea Nitrogen,18,mg/dL,7,20,2025-11-20,Normal
+creatinine,Creatinine,0.92,mg/dL,0.6,1.2,2025-11-20,Normal kidney function
+calcium,Calcium,9.6,mg/dL,8.5,10.5,2025-11-20,Normal
+albumin,Albumin,4.5,g/dL,3.5,5.5,2025-11-20,Normal
+total_protein,Total Protein,7.2,g/dL,6.0,8.0,2025-11-20,Normal
+alt,ALT (SGPT),22,U/L,7,56,2025-11-20,Normal
+ast,AST (SGOT),26,U/L,10,40,2025-11-20,Normal
+alp,Alkaline Phosphatase,68,U/L,44,147,2025-11-20,Normal
+total_bilirubin,Total Bilirubin,0.8,mg/dL,0.1,1.2,2025-11-20,Normal

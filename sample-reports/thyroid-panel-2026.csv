@@ -1,0 +1,5 @@
+marker_id,marker_display,value,units,ref_low,ref_high,collected_date,notes
+tsh,TSH,2.5,mIU/L,0.4,4.5,2026-01-08,Normal thyroid function
+free_t4,Free T4,1.2,ng/dL,0.8,1.8,2026-01-08,Normal
+free_t3,Free T3,3.1,pg/mL,2.3,4.2,2026-01-08,Normal
+thyroid_peroxidase_ab,Thyroid Peroxidase Antibodies,12,IU/mL,0,35,2026-01-08,Negative for autoimmune thyroid disease
